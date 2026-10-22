@@ -8,9 +8,9 @@
 
 [**`🔒DESIGN MUSIC`**](https://designediting.my.canva.site/designmusic)
 
-### [**🔒`Design Editing 917`**](https://www.youtube.com/@FreelancerGitHub)
+### [**🔒`Design Editing 917`**](https://designediting.my.canva.site/socialmedia)
 
-🔒[**`YouTube`**](https://www.youtube.com/@FreelancerGitHub)
+🔒[**`YouTube`**](https://designediting.my.canva.site/socialmedia)
 
 
 
